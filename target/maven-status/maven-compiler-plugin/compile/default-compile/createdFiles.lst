@@ -1,0 +1,4 @@
+com\ecopay\core\CuentaBilletera.class
+com\ecopay\core\CuentaBase.class
+com\ecopay\core\OperableLealtad.class
+com\ecopay\core\TransaccionInvalidaException.class
